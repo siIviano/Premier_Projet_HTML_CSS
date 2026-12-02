@@ -1,0 +1,47 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&family=Slabo+27px&display=swap');
+h1{
+    font-family: "Bitcount Single";
+    font-weight: 400;
+}
+img{
+    border-radius: 50%;
+}
+    .img_width{
+    width: 100px;
+    }
+    .img_height{
+    height: 100px;
+    }
+
+p{
+    font-family: "Slabo 27px";
+    padding-right: 25%;
+    padding-left: 25%;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+h2{
+    font-family: "Bitcount Single";
+    font-weight: 400;
+}
+a:hover{
+    color: red;
+}
+iframe{
+    padding: 30px;
+    width: 960px;
+    height: 540px;
+}
+
+body{
+    text-align: center;
+    background-color: #a7c957;
+}
+header{
+    background-color: #6a994e;
+}
+footer{
+    background-color: #6a994e;
+}
